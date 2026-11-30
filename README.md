@@ -50,6 +50,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Zenodo](https://zenodo.org/) – Open-access research sharing platform developed by CERN.
 - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
 - [PLOS Data Repository](https://plos.org/data-accessibility/) – Promotes open data in science publishing.
+- [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
 
 ## Geospatial & Mapping Data
 
