@@ -43,6 +43,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Open State Foundation](https://openstate.eu/en/) – Projects to unlock government data in the Netherlands.
 - [OpenAIRE](https://www.openaire.eu/) – EU-based open access research and public data platform.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions as git histories, each change a commit dated the day it took effect.
+- [USCIS Civics Test & U.S. Officials Dataset](https://github.com/ByKite/uscis-civics-test-dataset) – CC0-1.0 dataset of the 2025 (128-question) and 2008 (100-question) U.S. naturalization civics tests, live federal/state/119th Congress officials, and 33,791 Census ZCTA5-to-district mappings in JSON, CSV, and JSONL.
 
 ## Science & Research Data
 
