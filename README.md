@@ -51,6 +51,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
 - [PLOS Data Repository](https://plos.org/data-accessibility/) – Promotes open data in science publishing.
 - [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
+- [Coding agent CLI downloads and releases on npm, monthly](https://caprock.dev/agent-cli-downloads/?ref=ds-list) – Monthly npm downloads and published versions of seven coding agents' command-line packages from 2025-02 on, each count with the public npm query it was read from. CSV.
 
 ## Geospatial & Mapping Data
 
