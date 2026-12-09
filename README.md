@@ -43,6 +43,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Open State Foundation](https://openstate.eu/en/) – Projects to unlock government data in the Netherlands.
 - [OpenAIRE](https://www.openaire.eu/) – EU-based open access research and public data platform.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions as git histories, each change a commit dated the day it took effect.
+- [Recall Kitchen](https://recallkitchen.com/) – Search and API over public recall records from government sources (CPSC, FDA, USDA, NHTSA, Health Canada).
 
 ## Science & Research Data
 
