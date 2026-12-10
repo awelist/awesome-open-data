@@ -50,6 +50,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Zenodo](https://zenodo.org/) – Open-access research sharing platform developed by CERN.
 - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
 - [PLOS Data Repository](https://plos.org/data-accessibility/) – Promotes open data in science publishing.
+- [Animal Taxonomy 365](https://github.com/soler-yang/animal-taxonomy-365) – CC0/MIT curated 365-species Linnaean taxonomy & ecological trait dataset with interactive browser explorer at [guesstheanimalgame.com](https://guesstheanimalgame.com/).
 - [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
 
 ## Geospatial & Mapping Data
