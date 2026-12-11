@@ -51,6 +51,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
 - [PLOS Data Repository](https://plos.org/data-accessibility/) – Promotes open data in science publishing.
 - [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
+- [Classic Guitar Pedal Circuits Dataset](https://github.com/0xDrummer/classic-pedal-circuits) - CC BY 4.0 open dataset of 72 canonical analog guitar effect circuits (1962-2016) in CSV and JSON, archived on CERN Zenodo (DOI 10.5281/zenodo.25012608).
 
 ## Geospatial & Mapping Data
 
