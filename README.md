@@ -73,7 +73,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [FRED](https://fred.stlouisfed.org/) – Economic research data from the U.S. Federal Reserve.
 - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
-- [Brisbane Bond Cleaning Transparency Dataset](https://jeremy665.github.io/brisbane-bond-cleaning-benchmarks/) – CC BY 4.0 dataset auditing 72 Greater Brisbane end-of-lease cleaning websites for upfront AUD pricing, GST clarity, add-on exclusions, guarantee windows, and QLD RTA Form 14a compliance, with snippet-verified JSON.
+- [Brisbane Bond Cleaning Transparency Dataset](https://jeremy665.github.io/brisbane-bond-cleaning-benchmarks/) - CC BY 4.0 dataset auditing 72 Greater Brisbane end-of-lease cleaning websites for upfront AUD pricing, GST clarity, add-on exclusions, guarantee windows, and QLD RTA Form 14a compliance, with snippet-verified JSON.
 
 ## Environment & Climate Data
 
