@@ -73,6 +73,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [FRED](https://fred.stlouisfed.org/) – Economic research data from the U.S. Federal Reserve.
 - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
+- [China Manufacturing Knowledge Base](https://zhizaofde.com/en/kb/) – CC BY 4.0 bilingual reference covering 31 GB/T 4754-2017 manufacturing categories and 51 industrial sectors (714 Markdown docs, v0.1 draft).
 
 ## Environment & Climate Data
 
