@@ -53,6 +53,8 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
 - [Cazimi Retrograde Ephemeris](https://github.com/cazimi-live/retrograde-ephemeris) – CC BY 4.0 JSON dataset of planetary retrograde stations, shadow boundaries and Sun conjunctions to the minute (UTC), computed from NASA JPL DE421.
 
+- [Chinese Calendar & Culture Open Data](https://chinesefortunetools.com/data/) – Gregorian–lunar calendar records for 1901–2100, with solar terms, zodiac year boundaries, and festivals in CSV, JSON, and SQLite.
+
 ## Geospatial & Mapping Data
 
 - [OpenStreetMap](https://www.openstreetmap.org/) – Collaborative map of the world.
