@@ -85,6 +85,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 ## Company & Corporate Data
 
 - [OpenCorporates](https://opencorporates.com/) – The largest open database of companies in the world.
+- [SaaS Facts](https://saasfacts.org/data/) - Public research dataset of vendor-stated SaaS pricing and compliance facts; CC BY 4.0 exports with datapackage.json; 193 tracked products.
 - [SEC EDGAR Database](https://www.sec.gov/edgar.shtml) – U.S. corporate financial filings.
 - [Companies House (UK)](https://www.gov.uk/government/organisations/companies-house) – UK company registration and filings.
 - [Kausate](https://kausate.com/) – Real-time company data API connected to official company registers worldwide.
