@@ -84,6 +84,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 
 ## Company & Corporate Data
 
+- [Chief Index Open CEO Panel](https://chiefindex.com/research) - Open CC BY 4.0 SEC-sourced dataset of 37,784 public-company CEO tenures and 45,722 active and historical issuers (2003 to 2026) with direct EDGAR filing URLs and Zenodo DOI.
 - [OpenCorporates](https://opencorporates.com/) – The largest open database of companies in the world.
 - [SEC EDGAR Database](https://www.sec.gov/edgar.shtml) – U.S. corporate financial filings.
 - [Companies House (UK)](https://www.gov.uk/government/organisations/companies-house) – UK company registration and filings.
