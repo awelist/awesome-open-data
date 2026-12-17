@@ -74,6 +74,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [FRED](https://fred.stlouisfed.org/) – Economic research data from the U.S. Federal Reserve.
 - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
+- [MoersbergerTools Open Data Germany](https://www.moersbergertools.de/daten/) – Verified CC-BY-4.0 reference CSV datasets for Germany 2026/2027 (statutory per diem allowances, retention periods § 147 AO/BEG IV, inheritance tax brackets, SGB XI care grades, DIN paper dimensions, email limits; Zenodo DOI `10.5281/zenodo.25333467`, [GitHub mirror](https://github.com/moersberger-cmd/moersberger-open-data)).
 
 ## Environment & Climate Data
 
