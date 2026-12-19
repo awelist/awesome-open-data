@@ -81,6 +81,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [NASA Climate Data](https://climate.nasa.gov/) – Climate and atmospheric data from NASA.
 - [Copernicus Open Access Hub](https://scihub.copernicus.eu/) – Sentinel satellite data from the European Space Agency.
 - [Global Forest Watch](https://www.globalforestwatch.org/) – Deforestation and forest monitoring data.
+- [TossMap](https://tossmap.com/data/) – Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
 
 ## Company & Corporate Data
 
