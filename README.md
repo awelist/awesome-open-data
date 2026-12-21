@@ -52,6 +52,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [PLOS Data Repository](https://plos.org/data-accessibility/) – Promotes open data in science publishing.
 - [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
 - [Cazimi Retrograde Ephemeris](https://github.com/cazimi-live/retrograde-ephemeris) – CC BY 4.0 JSON dataset of planetary retrograde stations, shadow boundaries and Sun conjunctions to the minute (UTC), computed from NASA JPL DE421.
+- [Historical Civil Time Zones and DST](https://github.com/dudumao6611/overseas-chinese-birth-timezone-data) – MIT-licensed CSV and JSON reference dataset of 256 historical civil time and daylight saving samples across 14 IANA zones, reproducibly checked against tzdb 2026b.
 
 ## Geospatial & Mapping Data
 
