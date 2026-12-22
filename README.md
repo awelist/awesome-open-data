@@ -43,6 +43,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Open State Foundation](https://openstate.eu/en/) – Projects to unlock government data in the Netherlands.
 - [OpenAIRE](https://www.openaire.eu/) – EU-based open access research and public data platform.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions as git histories, each change a commit dated the day it took effect.
+- [Border Index Visa Rule Matrix](https://borderindex.com/dataset/) – Open CC BY 4.0 dataset of 444 passport-by-destination visa rules (12 passports × 37 destinations): official source URLs and check dates for every row, verbatim government quotes for 325 rows, stay limits, and CSV/JSONL downloads.
 
 ## Science & Research Data
 
