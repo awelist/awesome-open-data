@@ -93,7 +93,6 @@ Open data enables transparency, innovation, and collaboration across science, go
 
 - [EveryPolitician](https://everypolitician.org/) – Data on national politicians in every country.
 - [India Election Results Open Data (ChunavUpdate)](https://chunavupdate.com/en/open-data/) – Free CC BY 4.0 open JSON datasets of official Election Commission of India (ECI) and State Election Commission (SEC) election results (1951–2026) across Lok Sabha, Vidhan Sabha, by-elections, and local bodies ([GitHub](https://github.com/chunavupdate/india-election-results-open-data), [Zenodo DOI](https://doi.org/10.5281/zenodo.25494139)).
-
 - [Open States](https://openstates.org/) – U.S. state-level legislation and lawmaker tracking.
 - [Election Data Archive](https://electiondataarchive.org/) – Open data on elections and voting behavior.
 - [ParlTrack](https://parltrack.org/) – European Parliament legislative data tracker.
