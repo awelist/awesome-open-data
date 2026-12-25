@@ -34,6 +34,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [UNdata](http://data.un.org/) – United Nations’ statistical databases.
 - [Kaggle Datasets](https://www.kaggle.com/datasets) – Collection of curated datasets across domains.
 - [Google Dataset Search](https://datasetsearch.research.google.com/) – A search engine for datasets.
+- [PC28 Draws](https://pc2f.cc/docs.html) – Open dataset and keyless JSON/CSV/XML API for Canadian PC28 lottery draws: 144,000+ draws since 2026-01-01 with the 20 raw Keno numbers, sum/size/parity statistics, omissions and streaks.
 
 ## Government Open Data
 
