@@ -96,6 +96,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Open States](https://openstates.org/) – U.S. state-level legislation and lawmaker tracking.
 - [Election Data Archive](https://electiondataarchive.org/) – Open data on elections and voting behavior.
 - [ParlTrack](https://parltrack.org/) – European Parliament legislative data tracker.
+- [USCIS Civics Test & U.S. Officials Dataset](https://github.com/ByKite/uscis-civics-test-dataset) – CC0-1.0 dataset of the 2025 (128-question) and 2008 (100-question) U.S. naturalization civics tests, current federal/state/119th Congress officials, and 33,791 Census ZCTA5-to-district mappings in JSON, CSV, and JSONL.
 
 ## Tools & Libraries
 
