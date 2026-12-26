@@ -82,6 +82,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [NASA Climate Data](https://climate.nasa.gov/) – Climate and atmospheric data from NASA.
 - [Copernicus Open Access Hub](https://scihub.copernicus.eu/) – Sentinel satellite data from the European Space Agency.
 - [Global Forest Watch](https://www.globalforestwatch.org/) – Deforestation and forest monitoring data.
+- [Open Energy Data](https://open-energy-data.com/) – European electricity prices, generation and cross-border flows from ENTSO-E and TSO data, with Excel download.
 
 ## Company & Corporate Data
 
