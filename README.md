@@ -73,6 +73,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [IMF Data](https://data.imf.org/) – Global macroeconomic data from the International Monetary Fund.
 - [FRED](https://fred.stlouisfed.org/) – Economic research data from the U.S. Federal Reserve.
 - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
+- [Tech Hiring in Europe by Week](https://sottava.com/data) – Weekly counts of tech jobs opened and closed in Europe by country and technology, with posting age and share of ads stating pay. CSV, CC BY 4.0.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
 
 ## Environment & Climate Data
