@@ -89,6 +89,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [SEC EDGAR Database](https://www.sec.gov/edgar.shtml) – U.S. corporate financial filings.
 - [Companies House (UK)](https://www.gov.uk/government/organisations/companies-house) – UK company registration and filings.
 - [Kausate](https://kausate.com/) – Real-time company data API connected to official company registers worldwide.
+- [Official free supplier lookups by country](https://github.com/Eklekta-VendorCheck/official-supplier-lookups) – Open dataset (CC BY 4.0) listing the official free company and tax ID lookup in 23 countries, as CSV and JSON.
 
 ## Civic & Political Data
 
