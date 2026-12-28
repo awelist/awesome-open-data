@@ -1,41 +1,106 @@
-doc "Awesome Name" {
+doc "Awesome Open Data" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality open data resources, tools, platforms, and projects across domains.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Open data enables transparency, innovation, and collaboration across science, governance, journalism, and more. This list is intended for developers, researchers, civic technologists, and data enthusiasts.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Open Data Portals" {
+    | - [Data.gov](https://www.data.gov/) – U.S. federal government’s open data portal.
+    | - [European Data Portal](https://data.europa.eu/en) – Aggregated public data from European countries.
+    | - [World Bank Open Data](https://data.worldbank.org/) – Global development data and indicators.
+    | - [UNdata](http://data.un.org/) – United Nations’ statistical databases.
+    | - [Kaggle Datasets](https://www.kaggle.com/datasets) – Collection of curated datasets across domains.
+    | - [Google Dataset Search](https://datasetsearch.research.google.com/) – A search engine for datasets.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Government Open Data" {
+    | - [UK Data Service](https://ukdataservice.ac.uk/) – Social and economic data for the UK.
+    | - [Canada Open Data](https://open.canada.ca/en/open-data) – Open datasets from the Government of Canada.
+    | - [India Open Government Data](https://data.gov.in/) – Government of India open data portal.
+    | - [Open State Foundation](https://openstate.eu/en/) – Projects to unlock government data in the Netherlands.
+    | - [OpenAIRE](https://www.openaire.eu/) – EU-based open access research and public data platform.
+    | - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions as git histories, each change a commit dated the day it took effect.
+    | - [Dubai Open Data Catalog](https://github.com/taza-ae/dubai-open-data-catalog) — Metadata for every open dataset and statistics table on the Dubai Data portal (data.dubai): publisher, summary, update frequency, columns, official link, and a map from old Dubai Pulse addresses.
+  }
+
+  section "Science & Research Data" {
+    | - [Figshare](https://figshare.com/) – Repository for research outputs and datasets.
+    | - [Zenodo](https://zenodo.org/) – Open-access research sharing platform developed by CERN.
+    | - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
+    | - [PLOS Data Repository](https://plos.org/data-accessibility/) – Promotes open data in science publishing.
+    | - [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
+    | - [Cazimi Retrograde Ephemeris](https://github.com/cazimi-live/retrograde-ephemeris) – CC BY 4.0 JSON dataset of planetary retrograde stations, shadow boundaries and Sun conjunctions to the minute (UTC), computed from NASA JPL DE421.
+  }
+
+  section "Geospatial & Mapping Data" {
+    | - [OpenStreetMap](https://www.openstreetmap.org/) – Collaborative map of the world.
+    | - [Natural Earth](https://www.naturalearthdata.com/) – Public domain map dataset of the world.
+    | - [USGS Earth Explorer](https://earthexplorer.usgs.gov/) – Satellite imagery and geospatial data from the U.S. Geological Survey.
+    | - [NASA Earthdata](https://earthdata.nasa.gov/) – Earth science data from NASA.
+  }
+
+  section "Healthcare & Medical Data" {
+    | - [CDC Data & Statistics](https://www.cdc.gov/datastatistics/index.html) – U.S. Centers for Disease Control public data.
+    | - [HealthData.gov](https://www.healthdata.gov/) – U.S. healthcare datasets.
+    | - [OpenNeuro](https://openneuro.org/) – Public data for neuroscience research.
+    | - [Global Health Observatory (WHO)](https://www.who.int/data/gho) – World Health Organization's open health data.
+  }
+
+  section "Financial & Economic Data" {
+    | - [OECD Data](https://data.oecd.org/) – Economic indicators from the OECD.
+    | - [IMF Data](https://data.imf.org/) – Global macroeconomic data from the International Monetary Fund.
+    | - [FRED](https://fred.stlouisfed.org/) – Economic research data from the U.S. Federal Reserve.
+    | - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
+    | - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
+    | - [AffiliateTable Data](https://affiliatetable.com/data/) - Published commission, cookie length, eligibility and payout terms for public affiliate programs, each row sourced to the program's own page and dated. CSV and JSON, CC BY 4.0.
+  }
+
+  section "Environment & Climate Data" {
+    | - [NOAA Climate Data](https://www.ncdc.noaa.gov/data-access) – U.S. National Oceanic and Atmospheric Administration.
+    | - [NASA Climate Data](https://climate.nasa.gov/) – Climate and atmospheric data from NASA.
+    | - [Copernicus Open Access Hub](https://scihub.copernicus.eu/) – Sentinel satellite data from the European Space Agency.
+    | - [Global Forest Watch](https://www.globalforestwatch.org/) – Deforestation and forest monitoring data.
+  }
+
+  section "Company & Corporate Data" {
+    | - [OpenCorporates](https://opencorporates.com/) – The largest open database of companies in the world.
+    | - [SEC EDGAR Database](https://www.sec.gov/edgar.shtml) – U.S. corporate financial filings.
+    | - [Companies House (UK)](https://www.gov.uk/government/organisations/companies-house) – UK company registration and filings.
+    | - [Kausate](https://kausate.com/) – Real-time company data API connected to official company registers worldwide.
+  }
+
+  section "Civic & Political Data" {
+    | - [EveryPolitician](https://everypolitician.org/) – Data on national politicians in every country.
+    | - [Open States](https://openstates.org/) – U.S. state-level legislation and lawmaker tracking.
+    | - [Election Data Archive](https://electiondataarchive.org/) – Open data on elections and voting behavior.
+    | - [ParlTrack](https://parltrack.org/) – European Parliament legislative data tracker.
+  }
+
+  section "Tools & Libraries" {
+    | - [CKAN](https://ckan.org/) – Powerful open-source data management system.
+    | - [Frictionless Data](https://frictionlessdata.io/) – Standards and tools for working with open data.
+    | - [DataHub](https://datahub.io/) – Platform for publishing and sharing datasets.
+    | - [OpenRefine](https://openrefine.org/) – A powerful tool for cleaning and transforming messy data.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science)** – Tools and communities for open scientific collaboration.
+    | - **[Awesome Open Governance](https://github.com/brandonhimpfen/awesome-open-governance)** – Transparency, civic tech, and open public policy tools.
+    | - **[Awesome Civic Tech](https://github.com/brandonhimpfen/awesome-civic-tech)** – Platforms and communities using tech for civic engagement.
+    | - **[Awesome Political Science](https://github.com/brandonhimpfen/awesome-political-science)** – Political datasets, theory, and analysis.
+    | - **[Awesome Journalism](https://github.com/brandonhimpfen/awesome-journalism)** – Resources for investigative and data journalism.
   }
 
   section "Contribute" {
@@ -45,17 +110,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
