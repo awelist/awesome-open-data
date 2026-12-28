@@ -104,6 +104,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Frictionless Data](https://frictionlessdata.io/) – Standards and tools for working with open data.
 - [DataHub](https://datahub.io/) – Platform for publishing and sharing datasets.
 - [OpenRefine](https://openrefine.org/) – A powerful tool for cleaning and transforming messy data.
+- [UK Public Data SDK](https://github.com/kjgservices/uk-public-data-sdk) - Zero-dependency Python and Node.js clients and CLI for the KG SERVICES Data API, covering UK and EU public tenders, clinical trials, UK planning data, CQC care providers and food hygiene ratings. MIT licence.
 
 ## Related Awesome Lists
 
