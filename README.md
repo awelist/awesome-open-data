@@ -76,6 +76,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
 - [AffiliateTable Data](https://affiliatetable.com/data/) - Published commission, cookie length, eligibility and payout terms for public affiliate programs, each row sourced to the program's own page and dated. CSV and JSON, CC BY 4.0.
+- [Observatório de Taxas](https://observatoriodetaxas.tec.br) – Free Brazilian economic indicators and prices from official sources (Banco Central and ANP), republished as open data in JSON with an OpenAPI specification.
 
 ## Environment & Climate Data
 
