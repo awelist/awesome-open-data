@@ -45,6 +45,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 
 ## Science & Research Data
 
+- [Births per Day in Germany with Moon Phase](https://sternzeichenrechner.de/daten/vollmond-geburten) - Daily live-birth counts in Germany from 2014 to 2025, combined with calculated moon phases and statistical comparisons; CSV dataset sourced from Destatis.
 - [Figshare](https://figshare.com/) – Repository for research outputs and datasets.
 - [Zenodo](https://zenodo.org/) – Open-access research sharing platform developed by CERN.
 - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
