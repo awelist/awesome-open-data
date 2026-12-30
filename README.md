@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of high-quality open data resources, tools, platforms, and projects across domains.
 
@@ -32,6 +32,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [UNdata](http://data.un.org/) – United Nations’ statistical databases.
 - [Kaggle Datasets](https://www.kaggle.com/datasets) – Collection of curated datasets across domains.
 - [Google Dataset Search](https://datasetsearch.research.google.com/) – A search engine for datasets.
+- [Diplomatica Factbook](https://diplomatica.io/data/) – Global country and territory data portal with a free JSON API, providing sourced facts, reporting periods, licensing information, and ready-to-use citations.
 
 ## Government Open Data
 
@@ -45,7 +46,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 
 ## Science & Research Data
 
-- [Births per Day in Germany with Moon Phase](https://sternzeichenrechner.de/daten/vollmond-geburten) - Daily live-birth counts in Germany from 2014 to 2025, combined with calculated moon phases and statistical comparisons; CSV dataset sourced from Destatis.
+- [Births per Day in Germany with Moon Phase](https://sternzeichenrechner.de/daten/vollmond-geburten) — Daily live-birth counts in Germany from 2014 to 2025, combined with calculated moon phases and statistical comparisons; CSV dataset sourced from Destatis.
 - [Figshare](https://figshare.com/) – Repository for research outputs and datasets.
 - [Zenodo](https://zenodo.org/) – Open-access research sharing platform developed by CERN.
 - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
@@ -73,9 +74,9 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [IMF Data](https://data.imf.org/) – Global macroeconomic data from the International Monetary Fund.
 - [FRED](https://fred.stlouisfed.org/) – Economic research data from the U.S. Federal Reserve.
 - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
-- [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) - Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level analysis, and CSV export.
+- [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) — Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level analysis, and CSV export.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
-- [AffiliateTable Data](https://affiliatetable.com/data/) - Published commission, cookie length, eligibility and payout terms for public affiliate programs, each row sourced to the program's own page and dated. CSV and JSON, CC BY 4.0.
+- [AffiliateTable Data](https://affiliatetable.com/data/) — Published commission, cookie length, eligibility and payout terms for public affiliate programs, each row sourced to the program's own page and dated. CSV and JSON, CC BY 4.0.
 
 ## Environment & Climate Data
 
@@ -107,11 +108,11 @@ Open data enables transparency, innovation, and collaboration across science, go
 
 ## Related Awesome Lists
 
-- **[Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science)** – Tools and communities for open scientific collaboration.
-- **[Awesome Open Governance](https://github.com/brandonhimpfen/awesome-open-governance)** – Transparency, civic tech, and open public policy tools.
-- **[Awesome Civic Tech](https://github.com/brandonhimpfen/awesome-civic-tech)** – Platforms and communities using tech for civic engagement.
-- **[Awesome Political Science](https://github.com/brandonhimpfen/awesome-political-science)** – Political datasets, theory, and analysis.
-- **[Awesome Journalism](https://github.com/brandonhimpfen/awesome-journalism)** – Resources for investigative and data journalism.
+- [Awesome Open Science](https://github.com/awelist/awesome-open-science) – Tools and communities for open scientific collaboration.
+- [Awesome Open Governance](https://github.com/awelist/awesome-open-governance) – Transparency, civic tech, and open public policy tools.
+- [Awesome Civic Tech](https://github.com/awelist/awesome-civic-tech) – Platforms and communities using tech for civic engagement.
+- [Awesome Political Science](https://github.com/awelist/awesome-political-science) – Political datasets, theory, and analysis.
+- [Awesome Journalism](https://github.com/awelist/awesome-journalism) – Resources for investigative and data journalism.
 
 ## Contribute
 
