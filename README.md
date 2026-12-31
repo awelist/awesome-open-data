@@ -60,6 +60,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Natural Earth](https://www.naturalearthdata.com/) – Public domain map dataset of the world.
 - [USGS Earth Explorer](https://earthexplorer.usgs.gov/) – Satellite imagery and geospatial data from the U.S. Geological Survey.
 - [NASA Earthdata](https://earthdata.nasa.gov/) – Earth science data from NASA.
+- [Atlas Anatolia Open Data](https://atlasanatolia.com/open-data) – CC BY-SA 4.0 dataset of 310 excavated archaeological sites across 67 countries in RFC 7946 GeoJSON and CSV, with Pleiades IDs, live CORS API, and Zenodo DOI (`10.5281/zenodo.25714916`).
 
 ## Healthcare & Medical Data
 
