@@ -43,6 +43,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [OpenAIRE](https://www.openaire.eu/) – EU-based open access research and public data platform.
 - [Global Law](https://github.com/lexifina/global-law) – The law of 208 jurisdictions as git histories, each change a commit dated the day it took effect.
 - [Dubai Open Data Catalog](https://github.com/taza-ae/dubai-open-data-catalog) — Metadata for every open dataset and statistics table on the Dubai Data portal (data.dubai): publisher, summary, update frequency, columns, official link, and a map from old Dubai Pulse addresses.
+- [StateChecked](https://statechecked.com/) – Public elevator contractor license records from 13 U.S. state registries, with the source and check date on each listing.
 
 ## Science & Research Data
 
