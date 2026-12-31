@@ -67,6 +67,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [HealthData.gov](https://www.healthdata.gov/) – U.S. healthcare datasets.
 - [OpenNeuro](https://openneuro.org/) – Public data for neuroscience research.
 - [Global Health Observatory (WHO)](https://www.who.int/data/gho) – World Health Organization's open health data.
+- [HealthWorld Supplement Label Dataset](https://www.healthworldlabels.com/data/supplement-labels) – Open dataset of supplement and protein bar label facts, with source URLs, reading dates, detailed label panels, and downloadable CSV files.
 
 ## Financial & Economic Data
 
