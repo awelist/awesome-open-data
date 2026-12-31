@@ -106,6 +106,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Frictionless Data](https://frictionlessdata.io/) – Standards and tools for working with open data.
 - [DataHub](https://datahub.io/) – Platform for publishing and sharing datasets.
 - [OpenRefine](https://openrefine.org/) – A powerful tool for cleaning and transforming messy data.
+- [SheetStitch](https://pankov-d.github.io/offline-helpers/merge/) – Combines CSV or TSV releases by column name in the browser and records the source file and line for each row.
 
 ## Related Awesome Lists
 
