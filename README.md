@@ -33,6 +33,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Kaggle Datasets](https://www.kaggle.com/datasets) – Collection of curated datasets across domains.
 - [Google Dataset Search](https://datasetsearch.research.google.com/) – A search engine for datasets.
 - [Diplomatica Factbook](https://diplomatica.io/data/) – Global country and territory data portal with a free JSON API, providing sourced facts, reporting periods, licensing information, and ready-to-use citations.
+- [Brandon Datasets](https://brandondatasets.com/) – Canonical open reference datasets (airports, airlines, train stations, currencies, HTTP status codes, software licenses, and no-fly zones) in CSV, JSON, Excel, GeoJSON, and Apache Parquet.
 
 ## Government Open Data
 
@@ -106,6 +107,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Frictionless Data](https://frictionlessdata.io/) – Standards and tools for working with open data.
 - [DataHub](https://datahub.io/) – Platform for publishing and sharing datasets.
 - [OpenRefine](https://openrefine.org/) – A powerful tool for cleaning and transforming messy data.
+- [provenancedb](https://pypi.org/project/provenancedb/) – Lightweight Python library for dataset provenance tracking and lineage metadata.
 
 ## Related Awesome Lists
 
