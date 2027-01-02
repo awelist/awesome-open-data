@@ -79,6 +79,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) — Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level analysis, and CSV export.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
 - [AffiliateTable Data](https://affiliatetable.com/data/) — Published commission, cookie length, eligibility and payout terms for public affiliate programs, each row sourced to the program's own page and dated. CSV and JSON, CC BY 4.0.
+- [U.S. State DOT & BLS PPI Construction Escalation Crosswalk](https://thepricechart.com/crosswalk/) — Crosswalk of 38 U.S. State DOT asphalt, fuel, and steel price-adjustment programs mapped to 93 official BLS Producer Price Index series (2017–2026), each state sourced to its official `.gov` portal and specification reference, plus an ALFRED point-in-time 4-month revision benchmark ([Zenodo DOI](https://doi.org/10.5281/zenodo.24755640)). CSV, XLSX, and JSON, CC0-1.0.
 
 ## Environment & Climate Data
 
